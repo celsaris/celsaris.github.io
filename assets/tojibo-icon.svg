@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="tjBg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#DFEBFD"/>
+    </linearGradient>
+    <filter id="tjShadow" x="16" y="18" width="84" height="90" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1E64F0" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#tjBg)"/>
+  <g filter="url(#tjShadow)">
+    <path d="M31 27C31 24.7909 32.7909 23 35 23H75C77.2091 23 79 24.7909 79 27V92L71 86.5L63 92L55 86.5L47 92L39 86.5L31 92V27Z" fill="#FFFFFF"/>
+  </g>
+  <rect x="41" y="45" width="22" height="5" rx="2.5" fill="#A9C8FA"/>
+  <rect x="41" y="56" width="16" height="5" rx="2.5" fill="#A9C8FA"/>
+  <rect x="41" y="72" width="28" height="6" rx="3" fill="#1E64F0"/>
+  <path d="M77 25V58C77 64.0751 81.9249 69 88 69C94.0751 69 99 64.0751 99 58V29C99 24.5817 95.4183 21 91 21C86.5817 21 83 24.5817 83 29V55C83 57.7614 85.2386 60 88 60C90.7614 60 93 57.7614 93 55V33" stroke="#1854D8" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
